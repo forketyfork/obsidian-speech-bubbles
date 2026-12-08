@@ -28,3 +28,6 @@ overrides:
   moment: ">=2.31.0 <3"
   source-map-js: ">=1.2.2 <2"
   "ws@8": ">=8.23.1 <9"
+
+# Only install versions published at least 7 days ago (minutes).
+minimumReleaseAge: 10080
