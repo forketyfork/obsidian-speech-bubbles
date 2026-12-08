@@ -13,6 +13,9 @@ updates:
       # typescript-eslint does not support TypeScript 7 yet. Track https://github.com/typescript-eslint/typescript-eslint/issues/10940.
       - dependency-name: "typescript"
         update-types: ["version-update:semver-major"]
+      # stylelint-config-obsidianmd 0.1.0 pulls stylelint-config-standard 40, which enables rules removed in stylelint 18, and peers on stylelint 17.
+      - dependency-name: "stylelint"
+        update-types: ["version-update:semver-major"]
     groups:
       all-dependencies:
         patterns:
