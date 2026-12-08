@@ -116,6 +116,7 @@ Key design principles:
 - Class methods order: lifecycle methods first, then functionality
 - Any text in UI elements should use "Sentence case" instead of "Title Case"
 - Avoid committing changes in `pnpm-lock.yaml` if you didn't change the `package.json` file, reset the `pnpm-lock.yaml` file instead
+- `pnpm-workspace.yaml` sets `minimumReleaseAge` to 7 days; a lockfile fix that needs a newer release has to wait instead of lowering it
 - Avoid committing `package-lock.json` or `yarn.lock`, since we use pnpm; if either is created as a result of your actions, remove it
 - **Create separate files for new classes**: As a rule, add new classes as separate files unless they are tightly coupled to existing code
 
